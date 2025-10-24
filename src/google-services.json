@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "473313144019",
+    "firebase_url": "https://analizadorapp-default-rtdb.firebaseio.com",
+    "project_id": "analizadorapp",
+    "storage_bucket": "analizadorapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473313144019:android:3c2cbed6bb920b58d37826",
+        "android_client_info": {
+          "package_name": "com.example.controlapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbp1q70y6s5rjuCFVnGSsxERIJZJCb6GE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
